@@ -1,0 +1,6 @@
+{
+  "name": "Kuganda Tech",
+  "description": "A digital financial inclusion platform for smallholder farmers in East Africa, featuring multi-language offline-first micro-loans, advisories, and suppliers marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
